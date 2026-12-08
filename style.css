@@ -1,0 +1,68 @@
+/*
+Theme Name: TokoKu Bisnis Digital
+Theme URI: https://example.com/tokoku-theme
+Author: Praktikum Web Programming
+Description: Custom WordPress Theme berbasis Bootstrap 5 untuk E-Commerce & Bisnis Digital.
+Version: 1.0.0
+Text Domain: tokoku
+*/
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.bg-brand {
+  background-color: #4f46e5 !important;
+}
+
+.text-brand {
+  color: #4f46e5 !important;
+}
+
+.btn-brand {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-brand:hover {
+  background-color: #4338ca;
+  color: #ffffff;
+}
+
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08);
+}
+
+.fs-7 {
+  font-size: 0.875rem;
+}
+
+.fs-8 {
+  font-size: 0.75rem;
+}
+
+/* Styling untuk wp_nav_menu agar sesuai class Bootstrap */
+.navbar-nav .menu-item a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  color: #334155;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar-nav .menu-item a:hover,
+.navbar-nav .current-menu-item a {
+  color: #4f46e5 !important;
+}
